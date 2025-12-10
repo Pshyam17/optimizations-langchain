@@ -3,6 +3,7 @@ Test settings module for the LS Run Handler.
 
 This module provides a function to load test-specific settings.
 """
+
 from ls_py_handler.config.settings import Settings
 
 
