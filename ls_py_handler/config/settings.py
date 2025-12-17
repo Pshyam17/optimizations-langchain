@@ -4,6 +4,7 @@ Settings module for the LS Run Handler.
 This module provides configuration settings for the application,
 with values loaded from environment variables and sensible defaults.
 """
+
 import os
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
